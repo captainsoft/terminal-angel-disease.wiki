@@ -1,6 +1,6 @@
-The Terminal Angel Disease
+## The Terminal Angel Disease
 
-An Indie RPG by Captainsoft.
+### An Indie RPG by Captainsoft.
 
 Links:  
 http://www.captainsoft.de/  
